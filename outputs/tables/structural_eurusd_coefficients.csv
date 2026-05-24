@@ -1,0 +1,6 @@
+Regressor,Estimate,Std_Error,t_value,p_value
+Intercept,-0.2007,0.1937,-1.036,0.3013
+M2 growth differential,-86.0326,30.7548,-2.797,0.0056
+Industrial production differential,-1.4709,10.5221,-0.14,0.889
+CPI inflation differential,-16.7881,37.0341,-0.453,0.6508
+Short-rate level differential,-0.1959,0.1297,-1.51,0.1326

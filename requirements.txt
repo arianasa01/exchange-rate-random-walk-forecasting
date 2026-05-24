@@ -1,0 +1,12 @@
+R packages:
+readr
+dplyr
+tidyr
+lubridate
+ggplot2
+tseries
+forecast
+reshape2
+stringr
+
+Note: the submitted dissertation used GARCH modelling. The public portfolio workflow includes the final reported GARCH benchmark table, so the project does not require installing rugarch to reproduce the portfolio tables.
